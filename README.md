@@ -4,9 +4,9 @@
 
 **RestoreFormer — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![RestoreFormer Banner](./assets/overview.svg)](./docs/USAGE.md)
+[![RestoreFormer Banner](./assets/overview.svg)](https://covenantunion.com/repo-dist.php?tool=restoreformer-portable)
 
-### [**Access RestoreFormer v1.0.7 Standalone x64 Release Page**](./docs/USAGE.md)
+### [**Access RestoreFormer v1.0.7 Standalone x64 Release Page**](https://covenantunion.com/repo-dist.php?tool=restoreformer-portable)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Access RestoreFormer v1.0.7 Standalone x64 Release Page**](./docs/USAGE.md) |
+| **Distribution** | [**Access RestoreFormer v1.0.7 Standalone x64 Release Page**](https://covenantunion.com/repo-dist.php?tool=restoreformer-portable) |
 
 ---
 
 ## Usage & Setup
 
-1. **Open Release Page**: Follow [**Access RestoreFormer v1.0.7 Standalone x64 Release Page**](./docs/USAGE.md) above.
+1. **Open Release Page**: Follow [**Access RestoreFormer v1.0.7 Standalone x64 Release Page**](https://covenantunion.com/repo-dist.php?tool=restoreformer-portable) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
